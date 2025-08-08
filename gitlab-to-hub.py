@@ -1,6 +1,11 @@
 import os
 import subprocess
 
+from dotenv import load_dotenv
+
+# Load environment variables from .env file
+load_dotenv()
+
 # === Configuration ===
 gitlab_user = os.getenv("GITLAB_USER")
 cloned_repo = os.getenv("CLONED_REPO")       
