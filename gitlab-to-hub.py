@@ -9,7 +9,7 @@ github_user = os.getenv("GITHUB_USER")
 destination_base_path = os.path.expanduser("")  # Change as needed
 
 # Derived paths and URLs
-gitlab_url = f"git@gitlab-student.macs.hw.ac.uk:{gitlab_user}/{cloned_repo}.git"
+gitlab_url = f"your gitlab url:{gitlab_user}/{cloned_repo}.git"
 repo_path = os.path.join(destination_base_path, cloned_repo)
 github_url = f"https://github.com/{github_user}/{github_repo}"
 
